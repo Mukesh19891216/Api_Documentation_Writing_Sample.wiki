@@ -13,9 +13,45 @@ This is the Technical writing portfolio of Mukesh Kumar.
 
 * To copy the secret key, hover the pointer towards the secret key phase and click **Copy**.
 
-> How to Authenticate API?
-
-You can use the following options to view:
+To view:
 
 > Credit Balance
+
+`GET` is used to retrieve the balance.
+
+Endpoint to retrieve the balance is: 
+
+`{{baseUrl}}/v1/balance`
+
+Response:
+
+Response returns the standard codes.
+
+Response:
+
+Status: `200` OK
+
+{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "inr",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}
+
 
